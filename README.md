@@ -2,7 +2,7 @@
 
 
 🙋‍♀️ 简介
-这是北京信息科技大学2023年小学期《开源软件开发技术》课程的项目仓库
+这是北京信息科技大学2026年小学期《开源软件开发技术》课程的项目仓库
 
 🌈 贡献指南
 每个小组都有一个项目仓库，组长作为仓库管理员，组员进行项目协作
@@ -15,12 +15,16 @@ https://github.com/BistuOpenSource/OSSDT2021
 https://github.com/Bistu-OSSDT-2022/
 
 ## 2023年课程仓库
-https://github.com/Bistu-OSSDT-2023/
+https://github.com/Bistu-OSSDT-2024/
+
+## 2024年课程仓库
+https://github.com/Bistu-OSSDT-2024/
+
+## 2025年课程仓库
+https://github.com/Bistu-OSSDT-2025/
 
 ## 开源夏令营
-开源夏令营 中科院软件所“开源软件供应链点亮计划”OSPP  https://summer-ospp.ac.cn
-
-阿里巴巴编程之夏 https://asoc2022.opensource.alibaba.com/ 
+中科院软件所“开源软件供应链点亮计划”OSPP  https://summer-ospp.ac.cn
 
 CCF GitLink开源编程夏令营 https://www.gitlink.org.cn/glcc 
 
