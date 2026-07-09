@@ -68,11 +68,13 @@ Linux基金会开源指南(https://linuxfoundation.cn/resources/open-source-guid
 
 MIT - The Missing Semester of Your CS Education https://missing-semester-cn.github.io/
 
-哈佛大学 计算机导论CS50 https://www.edx.org/course/introduction-computer-science-harvardx-cs50x
+哈佛大学 CS50 计算机导论 https://www.edx.org/course/introduction-computer-science-harvardx-cs50x
 
-斯坦福大学 计算机导论CS101 https://online.stanford.edu/course/computer-science-101-self-paced
+斯坦福大学 CS101 计算机导论 https://online.stanford.edu/course/computer-science-101-self-paced
 
 康奈尔大学 CS 5152 (Fall 2019) - Open-Source Software Engineering  https://www.cs.cornell.edu/courses/cs5152/2019fa/
+
+斯坦福大学 CS146S 现代软件开发: The Modern Software Developer https://themodernsoftware.dev/
 
 ## 学习网站和工具
 
